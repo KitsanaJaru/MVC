@@ -1,0 +1,6 @@
+claim_id,claimant_id,submit_date,claim_status
+12345678,C001,2025-01-05,Calculated
+23456789,C002,2025-01-06,Pending
+34567891,C003,2025-01-07,Calculated
+45678912,C004,2025-01-08,Calculated
+56789123,C005,2025-01-09,Pending

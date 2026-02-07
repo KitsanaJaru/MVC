@@ -1,0 +1,3 @@
+id,password,role,status
+user1,pass123,user,active
+admin,adminpass,admin,active

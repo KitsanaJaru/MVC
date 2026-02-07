@@ -1,0 +1,4 @@
+policy_id,claim_type,max_amount,description
+P001,Low Income,6500,Income < 6500 receive fixed 6500 THB
+P002,General,20000,Income between 6500 and 50000 receive income-based compensation
+P003,High Income,20000,Income >= 50000 receive income / 5 capped at 20000
